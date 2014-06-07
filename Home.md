@@ -1,6 +1,6 @@
 ## Query 
 
-FluentDOM\Query is a list of element and/or text nodes with a fluent interface. It provides a lot of methods
+[[FluentDOM\Query|Query]] is a list of element and/or text nodes with a fluent interface. It provides a lot of methods
 to find and manipulate an existing XML document.
 
 It is the original FluentDOM class (up to 4.x). It is an implementation of jQueries Traversing and Manipulation APIs in PHP.
