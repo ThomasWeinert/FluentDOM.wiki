@@ -1,5 +1,3 @@
-FluentDOM 5 consists of several connected parts.
-
 ## Query 
 
 FluentDOM\Query is a list of element and/or text nodes with a fluent interface. It provides a lot of methods
