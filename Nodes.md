@@ -2,4 +2,4 @@
  
 ## Properties
  
-* [document|Nodes-Document] 
+* [[document|Nodes-Document]] 
