@@ -1,0 +1,13 @@
+# FluentDOM\Element
+
+`FluentDOM\Element` extends [DOMElement](http://www.php.net/manual/en/class.domelement.php).
+
+## Methods
+
+* [[->append()|Element-Append]]
+* [[->appendXml()|Element-AppendXml]]
+* [[->evaluate()|Element-Evaluate]]
+* [[->find()|Element-Find]]
+* [[->saveHtml()|Element-SaveHtml]]
+* [[->saveXml()|Element-SaveXml]]
+* [[->saveXmlFragment()|Element-SaveXmlFragment]]
