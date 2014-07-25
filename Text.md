@@ -1,6 +1,6 @@
 # FluentDOM\Text
 
-`FluentDOM\Text` extends `DOMText` and allows it to be cast to a string.
+`FluentDOM\Text` extends [DOMText](http://www.php.net/manual/en/class.domtext.php) and allows it to be cast to a string.
 
 ```php
 $dom = new FluentDOM\Document();
