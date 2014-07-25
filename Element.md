@@ -12,3 +12,9 @@
 * [[->saveHtml()|Element-SaveHtml]]
 * [[->saveXml()|Element-SaveXml]]
 * [[->saveXmlFragment()|Element-SaveXmlFragment]]
+
+## Interfaces
+
+* [[Traversable|Element-Traversable]]
+* [[Countable|Element-Countable]]
+* [[ArrayAccess|Element-ArrayAccess]]
