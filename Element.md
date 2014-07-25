@@ -5,6 +5,7 @@
 ## Methods
 
 * [[->append()|Element-Append]]
+* [[->appendElement()|Element-AppendElement]]
 * [[->appendXml()|Element-AppendXml]]
 * [[->evaluate()|Element-Evaluate]]
 * [[->find()|Element-Find]]
