@@ -4,7 +4,7 @@
 
 ```php
 $dom = new FluentDOM\Document();
-$dom->loadXml('<text>Hello World!</text>');
+$dom->loadXml('<xml>Hello World!</xml>');
 echo $dom->documentElement->firstChild;
 ```
 
