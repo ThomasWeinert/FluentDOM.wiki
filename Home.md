@@ -6,7 +6,7 @@ But it now provides several classes that extend the PHP DOM classes. They provid
 
 ## Node Lists
 
-This two classes are powerful version of the DOMNodeList class for element and text nodes.
+This two classes are list classes for element and text nodes.
 
  * [[Nodes]] - basic traversing, chaining and loading
  * [[Query]] - jQuery API
