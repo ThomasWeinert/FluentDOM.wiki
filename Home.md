@@ -26,7 +26,6 @@ This two classes are powerful version of the DOMNodeList class for element and t
  * [[Appendable|Appendable]] - Append an object to an XML element node
  * [[XmlSerializable|XmlSerializable]] - serialize an object into an XML fragment
     * [[XmlSerialize]] - A trait that implements XmlSerializable
-
  * [[Loadable]]
 
 
