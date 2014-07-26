@@ -1,20 +1,32 @@
-## Query 
+## FluentDOM
 
-[[FluentDOM\Query|Query]] is a list of element and/or text nodes with a fluent interface. It provides a lot of methods
-to find and manipulate an existing XML document.
+FluentDOM is a small library that encasulates PHPs DOM API. Up to version 4.x it was mostly an implementation of the jQuery Traversing and Manipulation APIs. Version 5 is an reimplementation. This interface is still here and implemented in the [[FluentDOM\Query|Query]] class. 
 
-It is the original FluentDOM class (up to 4.x). It is an implementation of jQueries Traversing and Manipulation APIs in PHP.
+But it now provides several classes that extend the PHP DOM classes. They provide shortcuts, syntax sugar and some workarounds for bugs.
 
-## DOM Extensions
+## Node Lists
 
-With FluentDOM 5, several classes that extend the PHP DOM classes are included. They provide shortcuts, syntax sugar and some workarounds for bugs.
+This two classes are list classes for element and text nodes.
 
- * Document
- * Element
- * Xpath 
+ * [[Nodes]] - basic traversing, chaining and loading
+ * [[Query]] - jQuery API
+
+## DOM Child Classes
+
+ * [[Attribute]] - extends DOMAttribute
+ * [[CdataSection]] - extends DOMCdataSection
+ * [[Comment]] - extends DOMComment
+ * [[Document]] - extends DOMDocument
+ * [[Element]] - extends DOMElement
+ * [[Text]] - extends DOMText
+ * [[Xpath]] - extends DOMXpath
 
 ## Interfaces and Traits
 
-FluentDOM\XmlAppendable and FluentDOM\XmlSerializable provide interface to integrate your own classes into DOM. FluentDOM\XmlSerialize is a trait that implements FluentDOM\XmlSerializable. 
+ * [[Appendable|Appendable]] - Append an object to an XML element node
+ * [[XmlSerializable|XmlSerializable]] - serialize an object into an XML fragment
+    * [[XmlSerialize]] - A trait that implements XmlSerializable
+ * [[Loadable]]
+
 
 

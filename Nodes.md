@@ -5,11 +5,11 @@ It implements the loading, chaining and namespace features.
  
 ## Properties
  
-* [[$contentType|Nodes-ContentType]]
-* [[$document|Nodes-Document]] 
-* [[$length|Nodes-Length]]
-* [[$onPrepareSelector|Nodes-onPrepareSelector]]
-* [[$xpath|Nodes-Xpath]] 
+* [[->contentType|Nodes-ContentType]]
+* [[->document|Nodes-Document]] 
+* [[->length|Nodes-Length]]
+* [[->onPrepareSelector|Nodes-onPrepareSelector]]
+* [[->xpath|Nodes-Xpath]] 
 
 ## Interfaces
 
@@ -19,19 +19,19 @@ It implements the loading, chaining and namespace features.
 
 ## Traversing
 
-* [[.each()|Nodes-Each]]
-* [[.end()|Nodes-End]]
-* [[.find()|Nodes-Find]]
-* [[.index()|Nodes-Index]]
-* [[.item()|Nodes-Item]]
-* [[.unique()|Nodes-Unique]]
+* [[->each()|Nodes-Each]]
+* [[->end()|Nodes-End]]
+* [[->find()|Nodes-Find]]
+* [[->index()|Nodes-Index]]
+* [[->item()|Nodes-Item]]
+* [[->unique()|Nodes-Unique]]
 
 ## Others
 
-* [[.load()|Nodes-Load]]
-* [[.loaders()|Nodes-Loaders]]
-* [[.push()|Nodes-Push]]
-* [[.registerNamespace()|Nodes-RegisterNamespace]]
-* [[.spawn()|Nodes-Spawn]]
-* [[.toArray()|Nodes-ToArray]]
-* [[.formatOutput()|Nodes-FormatOutput]]
+* [[->load()|Nodes-Load]]
+* [[->loaders()|Nodes-Loaders]]
+* [[->push()|Nodes-Push]]
+* [[->registerNamespace()|Nodes-RegisterNamespace]]
+* [[->spawn()|Nodes-Spawn]]
+* [[->toArray()|Nodes-ToArray]]
+* [[->formatOutput()|Nodes-FormatOutput]]
