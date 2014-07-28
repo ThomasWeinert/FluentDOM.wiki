@@ -7,7 +7,6 @@ A numeric key access the child node, a qualified name the attribute.
 
 ```php
 $xml = <<<'XML'
-<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Example Feed</title>
   <link href="http://example.org/"/>
