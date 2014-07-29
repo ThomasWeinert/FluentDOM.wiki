@@ -50,7 +50,7 @@ echo $fd->find('//greeting')->text();
 * [[->clone()|Query-Clone]]
 * [[->css()|Query-Css]]
 * [[->data()|Query-Data]]
-* [[->Query-Empty]]
+* [[->empty()|Query-Empty]]
 * [[->hasAttr()|Query-HasAttr]]
 * [[->hasClass()|Query-HasClass]]
 * [[->hasData()|Query-HasDAta]]
