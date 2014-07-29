@@ -1,3 +1,5 @@
+# FluentDOM\Nodes::$document
+
 The `FluentDOM\Nodes::$document` property provides access to the associated 
 `DOMDocument`. By default this will be a `FluentDOM\Document` instance, but it 
 depends on how you created the `FluentDOM\Nodes` instance.

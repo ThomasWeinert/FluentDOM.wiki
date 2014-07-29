@@ -1,3 +1,5 @@
+# FluentDOM\Nodes::$length
+
 Returns the count of the nodes. 
 
 ```php
