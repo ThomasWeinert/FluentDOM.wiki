@@ -26,11 +26,14 @@ Hello World!
 ```
 
 ## Usage: Load JSON
+
+```php
 $json = '{ "message" : "Hello World!" }';
 $fd = new FluentDOM\Nodes($json, 'text/json');
 foreach ($fd->find('//message') as $message) {
   echo $message->nodeValue;
 }
+```
 
 ### Output
 
