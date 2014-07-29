@@ -12,14 +12,14 @@ match that node/node list are returned.
 ## Usage
 
 ```php
-$xml = <<<XML
+$xml = <<<'XML'
 <html>
   <head>
     <title>Examples: FluentDOM\Query::find()</title>
   </head>
   <body>
     <p><span>Hello</span>, how are you?</p>
-    <p>Me? I'm <span>good</span>.</p>
+    <p>Me? I am <span>good</span>.</p>
   </body>
 </html>
 XML;
@@ -40,7 +40,7 @@ echo FluentDOM($xml)
   </head>
   <body>
     <p><span class="red">Hello</span>, how are you?</p>
-    <p>Me? I'm <span class="red">good</span>.</p>
+    <p>Me? I am <span class="red">good</span>.</p>
   </body>
 </html>
 ```
