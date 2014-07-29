@@ -1,4 +1,4 @@
-# FluentDOM\Element
+# FluentDOM\Element ArrayAccess
 
 `FluentDOM\Element` implements the [ArrayAccess](http://www.php.net/ArrayAccess) interface.
 A numeric key access the child node, a qualified name the attribute.
