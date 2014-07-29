@@ -13,6 +13,7 @@ echo $fd->find('//greeting')->text();
 ## Traversing
 
 * [[->add()|Query-Add]]
+* [[->addBack()|Query-AddBack]]
 * [[->children()|Query-Children]]
 * [[->closest()|Query-Closest]]
 * [[->contents()|Query-Contents]]
@@ -42,7 +43,6 @@ echo $fd->find('//greeting')->text();
 
 * [[->addClass()|Query-AddClass]]
 * [[->after()|Query-After]]
-* [[->andSelf()|Query-AndSelf]]
 * [[->append()|Query-Append]]
 * [[->appendTo()|Query-AppendTo]]
 * [[->attr()|Query-Attr]]
