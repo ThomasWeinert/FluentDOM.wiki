@@ -25,7 +25,6 @@ This two classes are list classes for element and text nodes.
 
  * [[Appendable|Appendable]] - Append an object to an XML element node
  * [[XmlSerializable|XmlSerializable]] - serialize an object into an XML fragment
-    * [[XmlSerialize]] - A trait that implements XmlSerializable
  * [[Loadable]]
 
 
