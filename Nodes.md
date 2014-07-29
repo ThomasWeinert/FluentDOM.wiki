@@ -30,8 +30,6 @@ It implements the loading, chaining and namespace features.
 
 * [[->load()|Nodes-Load]]
 * [[->loaders()|Nodes-Loaders]]
-* [[->push()|Nodes-Push]]
 * [[->registerNamespace()|Nodes-RegisterNamespace]]
-* [[->spawn()|Nodes-Spawn]]
 * [[->toArray()|Nodes-ToArray]]
 * [[->formatOutput()|Nodes-FormatOutput]]
