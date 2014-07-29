@@ -1,4 +1,4 @@
-# FluentDOM\Element Countable
+# FluentDOM\Element Traversable
 
 `FluentDOM\Element` implements the [Traversable](http://www.php.net/Traversable) interface. More specific it implements [IteratorAggregate](http://www.php.net/IteratorAggregate). The returned
 Iterator is a RecursiveIterator. So it can be used it iterate the child nodes or all descendants.
