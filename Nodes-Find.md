@@ -1,7 +1,7 @@
 # FluentDOM\Nodes::find()
 
 ```
-void find(string|DOMNode|DOMNodelist $selector[, bool $useDocumentContext = FALSE]);
+FluentDOM\Nodes find(string|DOMNode|DOMNodelist $selector[, bool $useDocumentContext = FALSE]);
 ```
 
 Searches for descendant elements that match the specified expression.

@@ -1,7 +1,7 @@
 # FluentDOM\Nodes::item()
 
 ```
-void item(int $position);
+DOMNode item(int $position);
 ```
 
 Provides access to the node by its position in the internal list. Together with the `$length` property this allows to access the nodes like in a [DOMNodeList](http://de.php.net/manual/en/class.domnodelist.php).

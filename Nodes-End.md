@@ -1,7 +1,7 @@
 # FluentDOM\Nodes::end()
 
 ```
-void end();
+FluentDOM\Nodes end();
 ```
 
 Traversing methods like [[FluentDOM\Nodes::find()|Nodes-Find]] return a new instance, but store

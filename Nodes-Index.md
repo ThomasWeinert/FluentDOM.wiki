@@ -1,7 +1,7 @@
 # FluentDOM\Nodes::index()
 
 ```
-void index([ NULL|string|\DOMNode|\Traversable $selector = NULL ]);
+int index([ NULL|string|\DOMNode|\Traversable $selector = NULL ]);
 ```
 
 The function has two modes. If a `$selector` is provided. It searches for that
