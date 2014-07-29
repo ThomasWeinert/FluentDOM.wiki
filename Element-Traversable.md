@@ -73,6 +73,10 @@ $xml = <<<'XML'
 </feed>
 XML;
 
+$dom = new FluentDOM\Document();
+$dom->preserveWhiteSpace = FALSE;
+$dom->loadXML($xml);
+
 $iterator = new RecursiveIteratorIterator(
   $dom->documentElement, RecursiveIteratorIterator::SELF_FIRST
 );
