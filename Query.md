@@ -21,7 +21,7 @@ echo $fd->find('//greeting')->text();
 * [[->end()|Nodes-End]] (inherited)
 * [[->eq()|Query-Eq]]
 * [[->filter()|Query-Filter]]
-* [[->find()|Query-Find]]
+* [[->find()|Nodes-Find]] (inherited)
 * [[->first()|Query-First]]
 * [[->get()|Query-Get]]
 * [[->has()|Query-Has]]

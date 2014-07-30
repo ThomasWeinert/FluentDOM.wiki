@@ -36,7 +36,7 @@ echo FluentDOM($xml)
 <?xml version="1.0"?>
 <html>
   <head>
-    <title>Examples: FluentDOM\Query::find()</title>
+    <title>Examples: FluentDOM\Nodes::find()</title>
   </head>
   <body>
     <p><span class="red">Hello</span>, how are you?</p>
