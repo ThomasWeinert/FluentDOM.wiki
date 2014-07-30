@@ -23,4 +23,4 @@ Output:
 ```
 
 See also:
-[[$length|Nodes-Length]]
+[[FluentDOM\Nodes::load()|Nodes-Load]]
