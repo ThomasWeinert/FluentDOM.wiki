@@ -4,6 +4,7 @@
 
 The returned iterator is an recursive iterator. You can iterate the found nodes and their children. 
 
+# Usage
 
 ```php
 $xml = <<<XML
@@ -21,7 +22,7 @@ foreach (FluentDOM($xml)->find('//p') as $key => $value) {
 }
 ```
 
-Output:
+### Output
 
 ```
 0: Hello
