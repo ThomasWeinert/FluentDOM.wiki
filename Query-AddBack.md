@@ -12,7 +12,7 @@ Add the previous selection to the current selection.
 $xml = <<<XML
 <html>
   <head>
-    <title>Examples: FluentDOM\Query::add()</title>
+    <title>Examples: FluentDOM\Query::addBack()</title>
   </head>
   <body>
     <p>I would like to say: <b>HELLO</b></p>
