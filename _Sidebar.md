@@ -1,8 +1,16 @@
  * [[Home]]
- * [[Query]]
+ * Lists
+   * [[Nodes]]
+   * [[Query]]
  * DOM
+   * [[Attribute]]
+   * [[CdataSection]]
+   * [[Comment]]
    * [[Document]]
    * [[Element]]
+   * [[Text]]
+   * [[Xpath]]
  * Interfaces
    * [[Appendable]]
    * [[Loadable]]
+   * [[XmlSerializable]]
