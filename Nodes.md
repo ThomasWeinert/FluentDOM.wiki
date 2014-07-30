@@ -8,7 +8,7 @@ It implements the loading, chaining and namespace features.
 * [[->contentType|Nodes-ContentType]]
 * [[->document|Nodes-Document]] 
 * [[->length|Nodes-Length]]
-* [[->onPrepareSelector|Nodes-onPrepareSelector]]
+* [[->onPrepareSelector|Nodes-OnPrepareSelector]]
 * [[->xpath|Nodes-Xpath]] 
 
 ## Interfaces
