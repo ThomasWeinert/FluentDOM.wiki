@@ -1,4 +1,4 @@
-# FluentDOM\Nodes::registerNamespace()
+## FluentDOM\Nodes::registerNamespace()
 
 ```
 void registerNamespace(string $prefix, string $namespace);
@@ -6,7 +6,7 @@ void registerNamespace(string $prefix, string $namespace);
 
 Registers a namespace for the Nodes instance. The namespace will be registered on the attached Xpath instance. If the document property contains a FluentDOM\Document, the namespace will be registered here, too.
 
-## Usage
+### Usage
 
 ```php
 $fd = new FluentDOM\Nodes(
@@ -16,7 +16,7 @@ $fd->registerNamespace('bar', 'urn:foo');
 echo $fd->find('//bar:message')[0];
 ```
 
-### Output
+#### Output
 
 ```
 Hello World!
