@@ -1,7 +1,7 @@
-# FluentDOM\Query::appendTo()
+# FluentDOM\Query::attr()
 
 ```
-FluentDOM\Query appendTo(string|array|\DOMNode|\DOMNodeList|Query $selector);
+FluentDOM\Query attr(string|array|\DOMNode|\DOMNodeList|Query $selector);
 ```
 
 Append all of the matched elements to another, specified, set of elements. Returns all of the inserted elements.
