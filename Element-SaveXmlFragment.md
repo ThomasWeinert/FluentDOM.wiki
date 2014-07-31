@@ -1,4 +1,4 @@
-# FluentDOM\Element::saveXmlFragment()
+## FluentDOM\Element::saveXmlFragment()
 
 ```
 string saveXmlFragment();
