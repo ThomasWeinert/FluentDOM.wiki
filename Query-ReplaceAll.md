@@ -1,4 +1,4 @@
-# FluentDOM\Query::replaceall()
+# FluentDOM\Query::replaceAll()
 
 ```
 FluentDOM\Query replaceAll(string|array|\DOMNode|\Traversable $selector);
