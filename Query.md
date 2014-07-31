@@ -69,10 +69,13 @@ echo $fd->find('//greeting')->text();
 ### Manipulation - Attributes
 
 * [[->attr()|Query-Attr]]
-* [[->data()|Query-Data]]
 * [[->hasAttr()|Query-HasAttr]]
-* [[->hasData()|Query-HasData]]
 * [[->removeAttr()|Query-RemoveAttr]]
+
+### Manipulation - Data Attributes
+
+* [[->data()|Query-Data]]
+* [[->hasData()|Query-HasData]]
 * [[->removeData()|Query-RemoveData]]
 
 ### Manipulation - Css
