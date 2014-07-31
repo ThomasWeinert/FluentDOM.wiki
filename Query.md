@@ -41,19 +41,12 @@ echo $fd->find('//greeting')->text();
 
 ## Manipulation
 
-* [[->addClass()|Query-AddClass]]
 * [[->after()|Query-After]]
 * [[->append()|Query-Append]]
 * [[->appendTo()|Query-AppendTo]]
-* [[->attr()|Query-Attr]]
 * [[->before()|Query-Before]]
 * [[->clone()|Query-Clone]]
-* [[->css()|Query-Css]]
-* [[->data()|Query-Data]]
 * [[->empty()|Query-Empty]]
-* [[->hasAttr()|Query-HasAttr]]
-* [[->hasClass()|Query-HasClass]]
-* [[->hasData()|Query-HasDAta]]
 * [[->html()|Query-Html]]
 * [[->insertAfter()|Query-InsertAfter]]
 * [[->insertBefore()|Query-InsertBefore]]
@@ -65,14 +58,27 @@ echo $fd->find('//greeting')->text();
 * [[->prevAll()|Query-PrevAll]]
 * [[->prevUntil()|Query-PrevUntil]]
 * [[->remove()|Query-Remove]]
-* [[->removeAttr()|Query-RemoveAttr]]
-* [[->removeClass()|Query-RemoveClass]]
-* [[->removeData()|Query-RemoveData]]
 * [[->replaceAll()|Query-ReplaceAll]]
 * [[->replaceWith()|Query-ReplaceWith]]
 * [[->text()|Query-Text]]
-* [[->toggleClass()|Query-ToggleClass]]
 * [[->wrap()|Query-Wrap]]
 * [[->wrapAll()|Query-WrapAll]]
 * [[->wrapInner()|Query-WrapInner]]
 * [[->xml()|Query-Xml]]
+
+### Manipulation - Attributes
+
+* [[->attr()|Query-Attr]]
+* [[->data()|Query-Data]]
+* [[->hasAttr()|Query-HasAttr]]
+* [[->hasData()|Query-HasData]]
+* [[->removeAttr()|Query-RemoveAttr]]
+* [[->removeData()|Query-RemoveData]]
+
+### Manipulation - Css
+
+* [[->addClass()|Query-AddClass]]
+* [[->css()|Query-Css]]
+* [[->hasClass()|Query-HasClass]]
+* [[->removeClass()|Query-RemoveClass]]
+* [[->toggleClass()|Query-ToggleClass]]
