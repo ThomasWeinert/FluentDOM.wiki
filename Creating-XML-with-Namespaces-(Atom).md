@@ -1,4 +1,4 @@
-# Creating XML With Namespaces (Atom)
+## Creating XML With Namespaces (Atom)
 
 The FluentDOM\Document includes a namespace resolver. You can register namespaces that will be used to resolve qualified names in methods like `createElement()` or `setAttribute()`. You can even register a default namespace. 
 
