@@ -1,8 +1,12 @@
 ## FluentDOM
 
-FluentDOM is a small library that encasulates PHPs DOM API. Up to version 4.x it was mostly an implementation of the jQuery Traversing and Manipulation APIs. Version 5 is an reimplementation. This interface is still here and implemented in the [[FluentDOM\Query|Query]] class. 
+FluentDOM is a small library that encapsulates PHPs DOM API. Up to version 4.x it was mostly an implementation of the jQuery Traversing and Manipulation APIs. Version 5 is an reimplementation. This interface is still here and implemented in the [[FluentDOM\Query|Query]] class. 
 
 But it now provides several classes that extend the PHP DOM classes. They provide shortcuts, syntax sugar and some workarounds for bugs.
+
+## Tasks
+
+* [[Creating a HTML Menu]]
 
 ## Node Lists
 
