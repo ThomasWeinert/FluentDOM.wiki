@@ -7,6 +7,8 @@ But it now provides several classes that extend the PHP DOM classes. They provid
 ## Tasks
 
 * [[Creating a HTML Menu]]
+* [[Creating XML with Namespaces (Atom)]]
+* [[Reading JSON]]
 
 ## Node Lists
 
