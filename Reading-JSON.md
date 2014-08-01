@@ -2,7 +2,7 @@
 
 FluentDOM is able to load JSON and convert it into an wellformed XML.
 
-PHP Loading JSON and reading data
+Loading JSON and reading data:
 
 ```php
 $fd = FluentDOM($json, 'text/json');
