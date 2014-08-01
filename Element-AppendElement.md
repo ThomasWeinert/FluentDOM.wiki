@@ -1,7 +1,9 @@
 ## FluentDOM\Element::appendElement()
 
 ```
-FluentDOM\Element appendElement(string $name [ , string $content = '' [ , array $attributes = NULL ]])
+FluentDOM\Element appendElement(
+  string $name [ , string $content = '' [ , array $attributes = NULL ]]
+)
 ```
 
 A shortcut to create, configure an append an element node.
