@@ -7,6 +7,7 @@
 * [[->append()|Element-Append]]
 * [[->appendElement()|Element-AppendElement]]
 * [[->appendXml()|Element-AppendXml]]
+* [[->applyNamespaces()|Element-ApplyNamespaces]]
 * [[->evaluate()|Element-Evaluate]]
 * [[->find()|Element-Find]]
 * [[->saveHtml()|Element-SaveHtml]]
