@@ -8,9 +8,7 @@ FluentDOM provides some shortcut functions to create nodes. The following exampl
 $dom = new FluentDOM\Document();
 
 // add the base menu node
-$menu = $dom->appendChild(
-  $dom->createElement('ul', ['class' => 'navigation'])
-);
+$menu = $dom->appendElement('ul', ['class' => 'navigation']);
 
 // step 2
 
