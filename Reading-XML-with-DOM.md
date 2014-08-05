@@ -1,6 +1,6 @@
 # Reading XML
 
-FluentDOM extends standard DOM classes to make it even easier to read data. Let's say you got an Atom feed.
+An example atom feed:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
