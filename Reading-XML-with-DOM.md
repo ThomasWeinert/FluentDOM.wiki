@@ -30,7 +30,7 @@ The feed uses an XML namespace, but no prefix.
 3. Register a prefix for the Atom namespace
 4. Find all title elements and iterate them.
   1. Output the title element node (will be cast to string)
-  2. Fetch the href attribute of the link element as string using FluentDOM\Element::evaluate() and output it.
+  2. Output href attribute of the sibling atom:link element.
 
 ```php
 $fd = FluentDOM($xml);
