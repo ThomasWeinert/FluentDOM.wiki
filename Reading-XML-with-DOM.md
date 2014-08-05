@@ -38,7 +38,7 @@ $fd->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 
 foreach ($fd->find('//atom:entry/atom:title') as $title) {
   echo $title, "\n";
-  echo $title->evaluate('string(parent::*/atom:link/@href)'), "\n\n";
+  echo FluentDOM($title)->siblings('self::atom:link')->attr['href'], "\n\n";
 }
 ```
 
