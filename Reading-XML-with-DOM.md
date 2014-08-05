@@ -55,7 +55,7 @@ http://example.org/2003/12/13/atom03
 2. Load the feed
 3. Register a prefix for the Atom namespace
 4. Fetch all title elements using FluentDOM\Document::evaluate() and iterate them.
-  1. Output the title element node (will be casted to string)
+  1. Output the title element node (will be cast to string)
   2. Fetch the href attribute of the link element as string using FluentDOM\Element::evaluate() and output it.
 
 ```php
