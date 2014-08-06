@@ -68,7 +68,7 @@ foreach ($dom->evaluate('//atom:entry/atom:title') as $title) {
   echo $title->evaluate('string(parent::*/atom:link/@href)'), "\n\n";
 }
 ```
-## Use PHP DOM API
+## Using PHPs DOM API
 
 For reference, here is how you could do the same with the PHP DOM classes.
 
