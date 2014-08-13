@@ -22,14 +22,45 @@ _(FluentDOM 5.0)_
 
 Types: `json`, `text/json`
 
+Converts Json into a XML optimized for Xpath. Data that can not be mapped is stored in a separate namespace.
+
+## Json Formats
+
+This are loaders for specific Json formats. The formats are used to map XML to Json.
+
 ### JsonML 
 
 _(FluentDOM 5.1)_
 
 Types: `jsonml`, `application/jsonml`, `application/jsonml+json`
 
+http://www.jsonml.org/
+
 ### BadgerFish
 
 _(FluentDOM 5.1)_
 
 Types: `badgerfish`, `application/badgerfish`, `application/badgerfish+json`
+
+http://badgerfish.ning.com/
+
+## PHP Objects
+
+Loaders for specific PHP classes
+
+### SimpleXML
+
+_(FluentDOM 5.1)_
+
+Types: `php/simplexml`
+
+Basically a wrapper for `dom_import_simplexml()`.
+
+### PDO
+
+_(FluentDOM 5.1)_
+
+Types: `php/pdo`
+
+Converts the result in a \PDOStatement. 
+
