@@ -2,6 +2,9 @@
  * Lists
    * [[Nodes]]
    * [[Query]]
+ * Conversions
+   * [[Loaders]]
+   * [[Serializers]]
  * DOM
    * [[Attribute]]
    * [[CdataSection]]
