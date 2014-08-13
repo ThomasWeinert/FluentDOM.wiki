@@ -2,7 +2,7 @@
  * Lists
    * [[Nodes]]
    * [[Query]]
- * Conversions
+ * Convertors
    * [[Loaders]]
    * [[Serializers]]
  * DOM
