@@ -1,5 +1,7 @@
 ## FluentDOM\Element::applyNamespaces()
 
+_(FluentDOM 5.1)_
+
 ```
 FluentDOM\Element appendElement(
   [ string|array $prefixes = NULL ]
