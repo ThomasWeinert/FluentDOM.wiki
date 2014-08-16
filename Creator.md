@@ -41,3 +41,54 @@ echo $_(
 <?xml version="1.0" encoding="UTF-8"?>
 <ul class="navigation"><li>FluentDOM</li></ul>
 ```
+
+## Creating Specific Nodes
+
+XML supports several types of nodes. Here a several methods for creating specific nodes:
+
+ * Creator::cdata() - CData Section
+ * Creator::comment() - Comment
+ * Creator::pi() - Processing Instruction
+
+```php
+$_ = FluentDOM::create();
+
+echo $_(
+  'ul',
+  ['class' => 'navigation'],
+  $_(
+    'li',
+    $_->cdata('FluentDOM')
+  )
+);
+```
+
+### Output
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ul class="navigation"><li><![CDATA[FluentDOM]]></li></ul>
+```
+
+## Accessing The Document
+
+If you case the result into a string it will save it as XML. Reading the document property return the created nodes in a DOM document. One possible use case would be generating HTML.
+
+```php
+$_ = FluentDOM::create();
+
+echo $_(
+  'ul',
+  ['class' => 'navigation'],
+  $_(
+    'li',
+    $_('a', ['href' => 'http://fluentdom.org'], 'FluentDOM')
+  )
+)->document->saveHtml();
+```
+
+### Output
+
+```html
+<ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
+```
