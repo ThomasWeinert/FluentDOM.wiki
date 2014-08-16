@@ -15,8 +15,6 @@ $_ = FluentDOM::create();
 echo $_('ul');
 ```
 
-### Output
-
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ul/>
@@ -34,8 +32,6 @@ echo $_(
   $_('li', 'FluentDOM')
 );
 ```
-
-### Output
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -63,8 +59,6 @@ echo $_(
 );
 ```
 
-### Output
-
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ul class="navigation"><li><![CDATA[FluentDOM]]></li></ul>
@@ -86,8 +80,6 @@ echo $_(
   )
 )->document->saveHtml();
 ```
-
-### Output
 
 ```html
 <ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
@@ -118,8 +110,6 @@ echo $_(
   )
 )->document->saveHtml();
 ```
-
-### Output
 
 ```html
 <ul class="navigation">
@@ -156,8 +146,6 @@ $dom
 echo $dom->saveHtml();
 ```
 
-### Output
-
 ```html
 <!DOCTYPE html>
 <html><body><div id="navigation">
@@ -165,3 +153,24 @@ echo $dom->saveHtml();
 </div></body></html>
 ```
 
+## Namespaces
+
+You can register namespaces on the Creator (actually they are registered on the internal document).
+
+```php
+$_ = FluentDOM::create();
+$_->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
+$_->formatOutput = TRUE;
+
+echo $_(
+  'atom:feed',
+  $_('atom:title', 'Example Feed')
+);
+```
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<atom:feed xmlns:atom="http://www.w3.org/2005/Atom">
+  <atom:title>Example Feed</atom:title>
+</atom:feed>
+```
