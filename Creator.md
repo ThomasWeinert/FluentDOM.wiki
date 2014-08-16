@@ -92,3 +92,75 @@ echo $_(
 ```html
 <ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
 ```
+
+## Iterating Data Sources
+
+`Creator::any()` provides a way to iterate a data source. The first argument is the data source. This could be a list of nodes from another document or an array. The second argument is a mapping function. It will be called for
+each item from the data source. If you allow the creator into the mapping function you can use it to create nodes from items.
+
+```php
+$_ = FluentDOM::create();
+$_->formatOutput = TRUE;
+
+$links = [
+  'http://www.fluentdom.org' => 'FluentDOM',
+  'http://www.php.net' => 'PHP'
+];
+
+echo $_(
+  'ul',
+  ['class' => 'navigation'],
+  $_->any(
+    $links,
+    function($text, $href) use($_) {
+      return $_('li', $_('a', ['href' => $href], $text));
+    }
+  )
+)->document->saveHtml();
+```
+
+### Output
+
+```html
+<ul class="navigation">
+<li><a href="http://www.fluentdom.org">FluentDOM</a></li>
+<li><a href="http://www.php.net">PHP</a></li>
+</ul>
+```
+
+## Append The Result
+
+The return value of the Creator functor implements [[FluentDOM\Appendable]]. This allows to appedn created fragments to existing documents.
+
+```php
+$dom = new FluentDOM\Document();
+$dom->loadHtml(
+  '<html><body><div id="navigation"/></body></html>'
+);
+
+$_ = FluentDOM::create();
+$dom
+  ->getElementById('navigation')
+  ->append(
+    $_(
+      'ul',
+      ['class' => 'navigation'],
+      $_(
+        'li',
+        $_('a', ['href' => 'http://fluentdom.org'], 'FluentDOM')
+      )
+    )
+  );
+
+echo $dom->saveHtml();
+```
+
+### Output
+
+```html
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><body><div id="navigation">
+<ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
+</div></body></html>
+```
+
