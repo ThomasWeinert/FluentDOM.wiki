@@ -135,7 +135,8 @@ The return value of the Creator functor implements [[FluentDOM\Appendable]]. Thi
 ```php
 $dom = new FluentDOM\Document();
 $dom->loadHtml(
-  '<html><body><div id="navigation"/></body></html>'
+  '<!DOCTYPE html>
+   <html><body><div id="navigation"/></body></html>'
 );
 
 $_ = FluentDOM::create();
@@ -158,7 +159,7 @@ echo $dom->saveHtml();
 ### Output
 
 ```html
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<!DOCTYPE html>
 <html><body><div id="navigation">
 <ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
 </div></body></html>
