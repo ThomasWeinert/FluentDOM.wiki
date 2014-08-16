@@ -2,7 +2,8 @@
  * Lists
    * [[Nodes]]
    * [[Query]]
- * Convertors
+ * [[Creator]] _(5.1)_
+ * Convertors _(5.1)_
    * [[Loaders]]
    * [[Serializers]]
  * DOM
