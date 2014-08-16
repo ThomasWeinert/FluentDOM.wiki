@@ -18,8 +18,9 @@ echo json_encode(new JsonML($dom), JSON_PRETTY_PRINT);
 
 ### Supported Formats
 
-_(FluentDOM 5.1)_
+_(FluentDOM >= 5.1)_
 
  * [BadgerFish](http://badgerfish.ning.com/)
  * [JsonML](http://www.jsonml.org/)
  * [RabbitFish](http://www.bramstein.com/projects/xsltjson/)
+ * [Rayfish](http://www.bramstein.com/projects/xsltjson/)
