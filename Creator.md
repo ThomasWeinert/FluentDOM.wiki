@@ -4,7 +4,7 @@ _(FluentDOM >= 5.1)_
 
 The `FluentDOM\Nodes\Creator` is a [functor](http://en.wikipedia.org/wiki/Function_object), a class usable like a function. In PHP you implement the magic method __invoke to support this. It allows you to have a function with a state/configuration.
 
-You can use the FluentDOM::create() method to get a new instance and assign it to a variable. 
+You can use the FluentDOM::create() function to get a new instance and assign it to a variable. 
 
 ## Basic Usage
 
