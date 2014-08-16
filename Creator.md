@@ -87,7 +87,7 @@ echo $_(
 
 ## Data Sources
 
-`Creator::any()` provides a way to iterate a data source. The first argument is the data source. This could be a list of nodes from another document or an array. The second argument is a mapping function. It will be called for
+`Creator::each()` provides a way to iterate a data source. The first argument is the data source. This could be a list of nodes from another document or an array. The second argument is a mapping function. It will be called for
 each item from the data source. If you allow the creator into the mapping function you can use it to create nodes from items.
 
 ```php
@@ -102,7 +102,7 @@ $links = [
 echo $_(
   'ul',
   ['class' => 'navigation'],
-  $_->any(
+  $_->each(
     $links,
     function($text, $href) use($_) {
       return $_('li', $_('a', ['href' => $href], $text));
