@@ -1,6 +1,6 @@
 # Creator
 
-_(FluentDOM 5.1)_
+_(FluentDOM >= 5.1)_
 
 The `FluentDOM\Nodes\Creator` is a [functor](http://en.wikipedia.org/wiki/Function_object), a class usable like a function. In PHP you implement the magic method __invoke to support this. It allows you to have a function with a state/configuration.
 
@@ -24,7 +24,7 @@ echo $_('ul');
 
 ## Attributes And Child Nodes
 
-Other arguments can set attributes (arrays or attribute nodes) and add text nodes (string) or child elements.
+Other arguments can set attributes (arrays or attribute nodes) and create text nodes (string) or child elements.
 
 ```php
 $_ = FluentDOM::create();
@@ -44,7 +44,7 @@ echo $_(
 
 ## Creating Specific Nodes
 
-XML supports several types of nodes. Here a several methods for creating specific nodes:
+XML supports several types of nodes. Use methods to creating specific nodes:
 
  * Creator::cdata() - CData Section
  * Creator::comment() - Comment
