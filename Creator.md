@@ -155,7 +155,7 @@ echo $dom->saveHtml();
 
 ## Namespaces
 
-You can register namespaces on the Creator (actually they are registered on the internal document).
+You can register namespaces on the Creator. (They are registered on the internal document, actually).
 
 ```php
 $_ = FluentDOM::create();
