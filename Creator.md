@@ -130,7 +130,7 @@ echo $_(
 
 ## Append The Result
 
-The return value of the Creator functor implements [[FluentDOM\Appendable|FluentDOM-Appendable]]. This allows to appedn created fragments to existing documents.
+The return value of the Creator functor implements [[FluentDOM\Appendable|Appendable]]. This allows to appedn created fragments to existing documents.
 
 ```php
 $dom = new FluentDOM\Document();
