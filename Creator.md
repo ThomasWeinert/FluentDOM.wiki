@@ -42,7 +42,7 @@ echo $_(
 <ul class="navigation"><li>FluentDOM</li></ul>
 ```
 
-## Creating Specific Nodes
+## Specific Nodes
 
 XML supports several types of nodes. Use methods to creating specific nodes:
 
@@ -70,7 +70,7 @@ echo $_(
 <ul class="navigation"><li><![CDATA[FluentDOM]]></li></ul>
 ```
 
-## Accessing The Document
+## The Document
 
 If you case the result into a string it will save it as XML. Reading the document property return the created nodes in a DOM document. One possible use case would be generating HTML.
 
@@ -93,7 +93,7 @@ echo $_(
 <ul class="navigation"><li><a href="http://fluentdom.org">FluentDOM</a></li></ul>
 ```
 
-## Iterating Data Sources
+## Data Sources
 
 `Creator::any()` provides a way to iterate a data source. The first argument is the data source. This could be a list of nodes from another document or an array. The second argument is a mapping function. It will be called for
 each item from the data source. If you allow the creator into the mapping function you can use it to create nodes from items.
@@ -128,7 +128,7 @@ echo $_(
 </ul>
 ```
 
-## Append The Result
+## Append
 
 The return value implements [[FluentDOM\Appendable|Appendable]]. This allows to append created fragments to existing documents.
 
