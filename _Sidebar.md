@@ -6,6 +6,7 @@
  * Convertors 
    * [[Loaders]]
    * [[Serializers]] _(5.1)_
+   * [[Transformers]] _(5.1)_
  * DOM
    * [[Attribute]]
    * [[CdataSection]]
