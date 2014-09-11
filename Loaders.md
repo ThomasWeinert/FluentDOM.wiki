@@ -44,7 +44,7 @@ Types: `badgerfish`, `application/badgerfish`, `application/badgerfish+json`
 
 http://badgerfish.ning.com/
 
-### Rayish
+### Rayfish
 
 _(FluentDOM 5.1)_
 
