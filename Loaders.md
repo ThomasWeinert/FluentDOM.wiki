@@ -44,6 +44,14 @@ Types: `badgerfish`, `application/badgerfish`, `application/badgerfish+json`
 
 http://badgerfish.ning.com/
 
+### Rayish
+
+_(FluentDOM 5.1)_
+
+Types: `rayfish`, `application/rayfish`, `application/rayfish+json`
+
+http://www.bramstein.com/projects/xsltjson/
+
 ## PHP Objects
 
 Loaders for specific PHP classes
