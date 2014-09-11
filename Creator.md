@@ -117,6 +117,27 @@ echo $_(
 <li><a href="http://www.php.net">PHP</a></li>
 </ul>
 ```
+If you don't like each(), try generators:
+
+```php
+$_ = FluentDOM::create();
+$_->formatOutput = TRUE;
+
+$links = [
+  'http://www.fluentdom.org' => 'FluentDOM',
+  'http://www.php.net' => 'PHP'
+];
+
+echo $_(
+  'ul',
+  ['class' => 'navigation'],
+  function () use ($_, $links) {
+    foreach ($links as $href => $text) {
+      yield $_('li', $_('a', ['href' => $href], $text));
+    }
+  }
+)->document->saveHtml();
+```
 
 ## Append
 
