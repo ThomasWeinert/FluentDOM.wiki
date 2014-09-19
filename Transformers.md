@@ -6,7 +6,8 @@ Transformers take a DOM document and transform it into a new one.
 
 ## Namespaces\Optimize
 
-This optimizes the xmlns/xmlns:*  attributes in an document. It puts the up into the ancestor node (if possible). 
+This optimizes the xmlns/xmlns:*  attributes in an document. It puts the prefix definition up into the farthest ancestor node possible. 
+
 You can provide a namespace to prefix mapping. The prefixes of all matching element/attributes are changed.
 
 ```php
