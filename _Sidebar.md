@@ -1,4 +1,5 @@
  * [[Home]]
+ * [[Functions]]
  * Lists
    * [[Nodes]]
    * [[Query]]
@@ -19,3 +20,4 @@
    * [[Appendable]]
    * [[Loadable]]
    * [[XmlSerializable]]
+ * [[Migrating SimpleXML]]
