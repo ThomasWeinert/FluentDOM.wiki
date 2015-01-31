@@ -11,6 +11,10 @@ But it now provides several classes that extend the PHP DOM classes. They provid
 * [[Creating a HTML Menu]]
 * [[Creating XML with Namespaces (Atom)]]
 
+## Static Class: FluentDOM
+
+The [[FluentDOM]] class provides static functions that are entry points into the library.
+
 ## Node Lists
 
 This two classes are list classes for element and text nodes.
