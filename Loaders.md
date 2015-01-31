@@ -1,6 +1,8 @@
 # Loaders
 
-Loaders are used to import data sources into DOM documents. They implements the [[Loadable]] interface. [[FluentDOM\Nodes::load()|Nodes-Load]] uses the loaders to provide support for different formats.
+Loaders are used to import data sources into DOM documents. They implement the [[Loadable]] interface. [[FluentDOM\Nodes::load()|Nodes-Load]] uses the loaders to provide support for different formats.
+
+FluentDOM 5.2 includes a [[plugin registration|Loader-Plugins]] for additional loaders. 
 
 ## Standard Loaders:
 
