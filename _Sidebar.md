@@ -6,6 +6,7 @@
  * [[Creator]] _(5.1)_
  * Convertors 
    * [[Loaders]]
+     * [[Plugins|Loader-Plugins]] _(5.2)_
    * [[Serializers]] _(5.1)_
    * [[Transformers]] _(5.1)_
  * DOM
@@ -20,4 +21,3 @@
    * [[Appendable]]
    * [[Loadable]]
    * [[XmlSerializable]]
- * [[Migrating SimpleXML]]
