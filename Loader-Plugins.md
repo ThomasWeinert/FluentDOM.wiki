@@ -11,7 +11,7 @@ The `composer.json` of the plugin should require the FluentDOM package and add a
 ```javascript
 {
   "require": {
-    "fluentdom/fluentdom": ">=5.2.*",
+    "fluentdom/fluentdom": "~5.2",
   },
   "autoload": {
      "files" : ["src/plugin.php"]
