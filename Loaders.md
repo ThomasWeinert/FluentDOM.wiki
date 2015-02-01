@@ -74,3 +74,13 @@ Types: `php/pdo`
 
 Converts the result in a \PDOStatement. 
 
+## Text
+
+### CSV
+
+_(FluentDOM 5.2)_
+
+Types: `text/csv`
+
+Converts CSV from different sources into JsonDOM XML. 
+
