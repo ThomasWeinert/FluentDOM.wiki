@@ -28,6 +28,8 @@ This two classes are list classes for element and text nodes.
  * [[CdataSection]] - extends DOMCdataSection
  * [[Comment]] - extends DOMComment
  * [[Document]] - extends DOMDocument
+ * [[DocumentFragment]] - extends DOMDocumentFragment
+ * [[ProcessingInstruction]] - extends DOMProcessingInstruction
  * [[Element]] - extends DOMElement
  * [[Text]] - extends DOMText
  * [[Xpath]] - extends DOMXpath
