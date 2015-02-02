@@ -34,6 +34,15 @@ This two classes are list classes for element and text nodes.
  * [[Text]] - extends DOMText
  * [[Xpath]] - extends DOMXpath
 
+### DOM Living Standard
+
+FluentDOM (_5.2_) implements parts of [DOM Living Standard](https://dom.spec.whatwg.org/#node-tree).
+
+* NonElementParentNode
+* ParentNode
+* NonDocumentTypeChildNode
+* ChildNode
+
 ## Interfaces and Traits
 
  * [[Appendable|Appendable]] - Append an object to an XML element node
