@@ -4,7 +4,8 @@
    * [[Nodes]]
    * [[Query]]
  * [[Creator]] _(5.1)_
- * [[Query Selectors]] _(5.3)_
+ * [[CSS Selectors]] 
+   * [[Query Selectors]] _(5.3)_
  * Convertors 
    * [[Loaders]]
      * [[Plugins|Loader-Plugins]] _(5.2)_
