@@ -1,6 +1,11 @@
 Optionally you can use CSS selectors with `FluentDOM\Query` and `FluentDOM\Document`/`FluentDOM\Element` (_FluentDOM >= 5.3 only_).
 
-FluentDOM _<= 5.2_ can use [Symfony CSS Selectors]() or [PhpCss](). With version _5.3_ an interface and connector packages were added. The connectors use a library to parse the CSS selector and convert it into an Xpath expression.
+FluentDOM _<= 5.2_ can use [Carica/PhpCss](https://github.com/ThomasWeinert/PhpCss) or [Symfony/CssSelector](https://github.com/symfony/CssSelector). With version _5.3_ an interface and connector packages were added. The connectors use a library to parse the CSS selector and convert it into an Xpath expression.
+
+Connector packages:
+
+  * [FluentDOM/Selectors-PHPCss](https://github.com/FluentDOM/Selectors-PHPCss)
+  * [FluentDOM/Selectors-Symfony](https://github.com/FluentDOM/Selectors-Symfony)
 
 ## FluentDOM::QueryCss()
 
