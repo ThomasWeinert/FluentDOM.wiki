@@ -29,5 +29,5 @@ The static function `FluentDOM::load()` loads a given source and returns an `Flu
 
 The extended node classes can be cast to string. This will return all text context of the node. It includes the text content of descendant nodes.
 
-`FluentDOM\Element` (element nodes) implement `ArrayAccess`. So you can use array syntax. A string offset will access the attribute, an integer offset a child node.
+`FluentDOM\Element` (element nodes) implement `ArrayAccess`. So you can use array syntax. A string offset will access the attribute value, an integer offset a child node.
 
