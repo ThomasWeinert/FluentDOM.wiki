@@ -24,7 +24,7 @@ _(FluentDOM 5.0)_
 
 Types: `json`, `text/json`
 
-Converts Json into a XML optimized for Xpath. Data that can not be mapped is stored in a separate namespace.
+Converts Json into a XML optimized for Xpath [[JsonDOM|Formats-JsonDOM]]. Data that can not be mapped is stored in a separate namespace.
 
 ## Json Formats
 
