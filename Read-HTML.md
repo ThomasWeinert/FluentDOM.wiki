@@ -9,7 +9,7 @@ $htmlFile = 'sample.html';
 $links = [];
 
 $document = FluentDOM::load(
-  $htmlFileName, 
+  $htmlFile, 
   'text/html', 
   [FluentDOM\Loader\Options::ALLOW_FILE => TRUE]
 );
@@ -19,6 +19,8 @@ foreach ($document('//a[@href]') as $a) {
     'href' => $a['href']
   ];
 }
+
+var_dump($links);
 ```
 
 The static function `FluentDOM::load()` loads a given source and returns an `FluentDOM\Document`. It can load different formats (depending on the installed plugins). As a security measure the standard loaders will not load files without an option - only strings.
