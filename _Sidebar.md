@@ -1,4 +1,8 @@
  * [[Home]]
+ * [[Getting Started]]
+    * [[Read HTML]]
+    * [[Read XML]]
+    * [[Create XML]]
  * [[Functions]]
  * Lists
    * [[Nodes]]
