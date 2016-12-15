@@ -8,6 +8,7 @@
  * Convertors 
    * [[Loaders]]
      * [[Plugins|Loader-Plugins]] _(5.2)_
+     * [[JsonDOM|Formats-JsonDOM]]
    * [[Serializers]] _(5.1)_
    * [[Transformers]] _(5.1)_
  * DOM
