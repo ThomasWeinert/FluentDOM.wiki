@@ -8,7 +8,11 @@ As a first example let's load some HTML and extract all link URLs and captions.
 $htmlFile = 'sample.html';
 $links = [];
 
-$document = FluentDOM::load($htmlFileName, 'text/html', [FluentDOM\Loader\Options::ALLOW_FILE => TRUE]);
+$document = FluentDOM::load(
+  $htmlFileName, 
+  'text/html', 
+  [FluentDOM\Loader\Options::ALLOW_FILE => TRUE]
+);
 foreach ($document('//a[@href]') as $a) {
   $links[] = [  
     'caption' => (string)$a,
