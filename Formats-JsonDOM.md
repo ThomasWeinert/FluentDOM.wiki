@@ -83,3 +83,19 @@ echo $document->saveXml();
   <examplename json:name="example name" json:type="number">42</examplename>
 </json:json>
 ```
+
+## Convertor Rules
+
+### JSON To XML
+
+1. Use the namespace `urn:carica-json-dom.2013` for format specific data
+2. add a root element node `{urn:carica-json-dom.2013}json`
+3. Objects with properties are added as element nodes with element child nodes
+4. Objects without properties get an additional `{urn:carica-json-dom.2013}type` attribute
+5. Strings are added as element nodes with a text child node
+6. Scalars (except strings) are added like strings but with an additional `{urn:carica-json-dom.2013}type` attribute
+7. Arrays are added with an child node for each array element. The default tag name for the value nodes is `_`. They get
+an `{urn:carica-json-dom.2013}type` attribute with the value `array`.
+8. The property name is used as the tag name
+9. If the property name is not a valid tag name, normalize and add the original as a `{urn:carica-json-dom.2013}name` attribute.
+
