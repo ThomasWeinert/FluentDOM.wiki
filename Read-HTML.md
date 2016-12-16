@@ -23,11 +23,19 @@ foreach ($document('//a[@href]') as $a) {
 var_dump($links);
 ```
 
+### FluentDOM::load()
+
 The static function `FluentDOM::load()` loads a given source and returns an `FluentDOM\Document`. It can load different formats (depending on the installed plugins). As a security measure the standard loaders will not load files without an option - only strings.
+
+### $document('//a[@href]')
 
 `FluentDOM\Document` and the other extended node classes implement the magic method `__invoke()`. So they can be used like functions. This will execute a Xpath expression with the node as the context.
 
+### (string)$a
+
 The extended node classes can be cast to string. This will return all text context of the node. It includes the text content of descendant nodes.
+
+### $a['href']
 
 `FluentDOM\Element` (element nodes) implement `ArrayAccess`. So you can use array syntax. A string offset will access the attribute value, an integer offset a child node.
 
