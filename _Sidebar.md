@@ -3,6 +3,10 @@
     * [[Read HTML]]
     * [[Read XML]]
     * [[Create XML]]
+ * Tasks
+    * [[Reading XML]]
+    * [[Reading JSON]] 
+    * [[Creating a HTML Menu]]
  * [[Functions]]
  * Lists
    * [[Nodes]]
