@@ -188,7 +188,7 @@ foreach ($document('/a:feed/a:entry') as $entry) {
 
 ## Create
 
-SimpleXML has some limit functionality for this, basically you can add child elements.
+SimpleXML has some limited functionality for this, basically you can add child elements.
 ```php
 $element = simplexml_load_string('<ul/>');
 $li = $element->addChild('li', 'FluentDOM');
@@ -197,10 +197,13 @@ echo $element->saveXml();
 ```
 
 FluentDOM extends DOM for that, so you still can use all the DOM methods to create, insert and replace nodes.
+`DOMDocument::createElement()` is extended. It can resolve namespace prefixes and add attributes.
 ```php
 $document = new FluentDOM\Document();
 $ul = $document->appendChild($document->createElement('ul'));
-$li = $ul->appendChild($document->createElement('li', 'FluentDOM', ['href' => 'http://fluentdom.org']));
+$li = $ul->appendChild(
+  $document->createElement('li', 'FluentDOM', ['href' => 'http://fluentdom.org'])
+);
 echo $document->saveHtml();
 ```
 
