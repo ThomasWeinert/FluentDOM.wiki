@@ -130,3 +130,100 @@ echo $element['attribute'], "\n";
 $element = FluentDOM::load($xml)->documentElement[1];
 echo $element->localName, "\n";
 ```
+
+## Children
+
+In SimpleXML the ->children() method allows access to an array
+containing the child elements
+```php
+$element = simplexml_load_string($xml);
+var_dump((string)$element->channel->children()[1]->title);
+```
+
+FluentDOM again uses Xpath. The expression results
+in a DOMNodelist object. It has methods to access its
+items and you can use iterator_to_array() to convert it into
+an array.
+```php
+$document = FluentDOM::load($xml);
+var_dump((string)$document('/rss/channel/item/title')->item(0));
+```
+Since PHP 5.6.3, DOMNodelist allows to use array syntax.
+```php
+$document = FluentDOM::load($xml);
+var_dump((string)$document('/rss/channel/item/title')[0]);
+```
+
+## Namespaces
+
+SimpleXMLs children() method is namespace aware. The first argument can
+a namespace uri or prefix (I suggest you always provide the namespace uri).
+```php
+$element = simplexml_load_string($xml);
+foreach ($element->children('http://www.w3.org/2005/Atom')->entry as $entry) {
+  echo $entry->children('http://www.w3.org/2005/Atom')->title, "\n";
+}
+```
+
+Or use SimpleXML to fetch the nodes, the problem here is that you will have
+to register them again and again on each node.
+```php
+$element = simplexml_load_string($xml);
+$element->registerXPathNamespace('a', 'http://www.w3.org/2005/Atom');
+foreach ($element->xpath('a:entry') as $entry) {
+  $entry->registerXPathNamespace('a', 'http://www.w3.org/2005/Atom');
+  echo $entry->xpath('a:title')[0], "\n";
+}
+```
+
+In FluentDOM the namespaces can be registered on the document object.
+All node objects will have access to the registered namespaces. 
+```php
+$document = FluentDOM::load($xml);
+$document->registerNamespace('a', 'http://www.w3.org/2005/Atom');
+foreach ($document('/a:feed/a:entry') as $entry) {
+  echo $entry('string(a:title)'), "\n";
+}
+```
+
+## Create
+
+SimpleXML has some limit functionality for this, basically you can add child elements.
+```php
+$element = simplexml_load_string('<ul/>');
+$li = $element->addChild('li', 'FluentDOM');
+$li['href'] = 'http://fluentdom.org';
+echo $element->saveXml();
+```
+
+FluentDOM extends DOM for that, so you still can use all the DOM methods to create, insert and replace nodes.
+```php
+$document = new FluentDOM\Document();
+$ul = $document->appendChild($document->createElement('ul'));
+$li = $ul->appendChild($document->createElement('li', 'FluentDOM', ['href' => 'http://fluentdom.org']));
+echo $document->saveHtml();
+```
+
+But here is a shortcut to add an element child.
+```php
+$document = new FluentDOM\Document();
+$ul = $document->appendElement('ul');
+$li = $ul->appendElement('li', 'FluentDOM', ['href' => 'http://fluentdom.org']);
+echo $document->saveHtml();
+```
+
+Additionally it has a dedicated API to create documents.
+The Creator is a function object. The first argument is the element name, the
+following arguments are attributes (array) or child nodes (scalars, nodes, ...).
+The calls can be nested, resulting in a really compact syntax.
+
+Methods of the Creator allow to add special nodes like comments.
+
+```php
+$_ = FluentDOM::create();
+$document = $_(
+  'ul',
+  $_('li', ['href' => 'http://fluentdom.org'], 'FluentDOM')
+)->document;
+echo $document->saveHtml();
+```
