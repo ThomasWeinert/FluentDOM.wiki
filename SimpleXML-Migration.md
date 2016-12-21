@@ -111,3 +111,22 @@ foreach ($document('/rss/channel/item/title') as $title) {
   echo $title, "\n";
 }
 ```
+
+## Attributes
+
+SimpleXML allows to use Array Syntax to access the attribute of an element node.
+```php
+$element = simplexml_load_string($xml);
+echo $element['attribute'], "\n";
+```
+
+If you use a qualified name FluentDOM does also, ...
+```php
+$element = FluentDOM::load($xml)->documentElement;
+echo $element['attribute'], "\n";
+```
+... but if it is an integer it will access the child nodes.
+```php
+$element = FluentDOM::load($xml)->documentElement[1];
+echo $element->localName, "\n";
+```
