@@ -4,6 +4,11 @@ FluentDOM is a small library that encapsulates PHPs DOM API. Up to version 4.x i
 
 But it now provides several classes that extend the PHP DOM classes. They provide shortcuts, syntax sugar and some workarounds for bugs.
 
+The original idea for the project was born in a workshop of Tobias Schlitt (http://schlitt.info) about
+the PHP XML extensions at the IPC Spring in Berlin. He used this idea to show
+XPath samples in the session. Since then he contributed several ideas and hints.
+The basic loader concept was his idea, too.
+
 ## Static Class: FluentDOM
 
 The [[FluentDOM]] class provides static functions that are entry points into the library.
