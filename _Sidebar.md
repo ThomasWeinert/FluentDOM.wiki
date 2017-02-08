@@ -1,5 +1,6 @@
  * [[Home]]
     * [[Backwards Compatibility]]
+    * [[jQuery]]
  * [[Getting Started]]
     * [[Read HTML]]
     * [[Read XML]]
