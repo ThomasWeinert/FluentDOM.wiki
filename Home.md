@@ -27,8 +27,9 @@ This two classes are list classes for element and text nodes.
  * [[Comment]] - extends DOMComment
  * [[Document]] - extends DOMDocument
  * [[DocumentFragment]] - extends DOMDocumentFragment
- * [[ProcessingInstruction]] - extends DOMProcessingInstruction
+ * [[EntityReference]] - extends DOMEntityReference
  * [[Element]] - extends DOMElement
+ * [[ProcessingInstruction]] - extends DOMProcessingInstruction
  * [[Text]] - extends DOMText
  * [[Xpath]] - extends DOMXpath
 
@@ -40,6 +41,10 @@ FluentDOM (_5.2_) implements parts of [DOM Living Standard](https://dom.spec.wha
 * ParentNode
 * NonDocumentTypeChildNode
 * ChildNode
+
+## XMLReader/XMLWriter
+
+FluentDOM (_6.1_) extends the [[XMLReader]] and [[XMLWriter]] classes to provide improved namespace handling.
 
 ## Interfaces and Traits
 
