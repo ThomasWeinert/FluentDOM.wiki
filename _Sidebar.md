@@ -10,6 +10,8 @@
     * [[Reading XML]]
     * [[Reading JSON]] 
     * [[Creating a HTML Menu]]
+ * [[Plugins]]
+    * [[Guidelines|Plugin-Guidelines]]
  * [[Functions]]
  * Lists
    * [[Nodes]]
