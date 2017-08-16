@@ -24,7 +24,7 @@
      * [[JsonDOM|Formats-JsonDOM]]
    * [[Serializers]] _(5.1)_
    * [[Transformers]] _(5.1)_
- * Extended DOM
+ * [[Extended DOM]]
    * [[Attribute]]
    * [[CdataSection]]
    * [[Comment]]
