@@ -28,11 +28,5 @@ well as a lot of syntax sugar.
 
 FluentDOM (_6.1_) extends the [[XMLReader]] and [[XMLWriter]] classes to provide improved namespace handling.
 
-## Interfaces and Traits
-
- * [[Appendable|Appendable]] - Append an object to an XML element node
- * [[XmlSerializable|XmlSerializable]] - serialize an object into an XML fragment
- * [[Loadable]] - Loaders for `FluentDOM\Nodes` and `FluentDOM\Query`
-
 
 
