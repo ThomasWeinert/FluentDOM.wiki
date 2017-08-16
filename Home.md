@@ -13,34 +13,16 @@ The basic loader concept was his idea, too.
 
 The [[FluentDOM]] class provides static functions that are entry points into the library.
 
-## Node Lists
+## jQuery Style Node List
 
-This two classes are list classes for element and text nodes.
-
- * [[Nodes]] - basic traversing, chaining and loading
- * [[Query]] - jQuery API
+[[FluentDOM\Query|Query]] implements a jQuery like traversing and manipulation Api
+This two classes are list classes for element and text nodes. The function `FluentDOM()`
+is an shortcut for `new FluentDOM\Query(...)`.
 
 ## DOM Child Classes
 
- * [[Attribute]] - extends DOMAttribute
- * [[CdataSection]] - extends DOMCdataSection
- * [[Comment]] - extends DOMComment
- * [[Document]] - extends DOMDocument
- * [[DocumentFragment]] - extends DOMDocumentFragment
- * [[EntityReference]] - extends DOMEntityReference
- * [[Element]] - extends DOMElement
- * [[ProcessingInstruction]] - extends DOMProcessingInstruction
- * [[Text]] - extends DOMText
- * [[Xpath]] - extends DOMXpath
-
-### DOM Living Standard
-
-FluentDOM (_5.2_) implements parts of [DOM Living Standard](https://dom.spec.whatwg.org/#node-tree).
-
-* NonElementParentNode
-* ParentNode
-* NonDocumentTypeChildNode
-* ChildNode
+FluentDOM extends most of the [[DOM node classes|Extended DOM]. It adds DOM Level 3 properties and method as 
+well as a lot of syntax sugar.
 
 ## XMLReader/XMLWriter
 
