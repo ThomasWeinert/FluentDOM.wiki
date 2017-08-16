@@ -25,15 +25,9 @@
    * [[Serializers]] _(5.1)_
    * [[Transformers]] _(5.1)_
  * [[Extended DOM]]
-   * [[Attribute]]
-   * [[CdataSection]]
-   * [[Comment]]
    * [[Document]]
    * [[DocumentFragment]]
    * [[Element]]
-   * [[EntityReference]]
-   * [[ProcessingInstruction]]
-   * [[Text]]
    * [[Xpath]]
  * [[XMLReader]] _(6.1)_
  * [[XMLWriter]] _(6.1)_
