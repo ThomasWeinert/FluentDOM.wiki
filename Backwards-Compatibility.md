@@ -1,5 +1,20 @@
 ## Backwards Compatibility Breaks
 
+### From 6.2 to 7.0
+
+The minimum required PHP version now is 7.0. HHVM is not supported any more.
+Scalar type hints and return types were added.
+
+Moved the extended DOM classes into the `FluentDOM\DOM` namespace. 
+(`FluentDOM\Document` -> `FluentDOM\DOM\Document`). `FluentDOM\Nodes\Creator` was moved
+to `FluentDOM\Creator`. Several internal classes were moved into a `FluentDOM\Utiltity`
+namespace.
+
+`FluentDOM\Query::get()` now return a `DOMNode`is the position was provided, not an array
+any more.
+
+`FluentDOM\DOM\Element::find()` was removed, use `FluentDOM($element)->find()`.
+
 ### From 5.3 to 6.0
 
 The minimum required PHP version now is 5.6.
