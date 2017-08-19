@@ -34,3 +34,13 @@ foreach ($videos as $video) {
 $writer->endElement();
 $writer->endDocument();
 ```
+
+## FluentDOM\XMLWriter::collapse()
+```php
+public function collapse(\DOMNode|\Traversable|array $nodes, int $maximumDepth = 1000)
+```
+
+This method allows you to write a DOM node or a list of DOM nodes into the XMLWriter output.
+In some regard it is the opposite of `XMLReader::expand()`.
+
+The second argument allows to limit the recursion depth.
