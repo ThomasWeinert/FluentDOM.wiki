@@ -1,11 +1,11 @@
-Optionally you can use CSS selectors with `FluentDOM\Query` and the extended DOM (_FluentDOM >= 5.3 only_).
-
-FluentDOM _<= 5.2_ can use [Carica/PhpCss](https://github.com/ThomasWeinert/PhpCss) or [Symfony/CssSelector](https://github.com/symfony/CssSelector). With version _5.3_ an interface and connector packages were added. The connectors use a library to parse the CSS selector and convert it into an Xpath expression.
+FluentDOM uses an interface and connector package were to add CSS selector support. The connectors use a library to parse the CSS selector and convert it into an Xpath expression.
 
 Connector packages:
 
   * [FluentDOM/Selectors-PHPCss](https://github.com/FluentDOM/Selectors-PHPCss)
   * [FluentDOM/Selectors-Symfony](https://github.com/FluentDOM/Selectors-Symfony)
+
+After you install them you can use CSS selectors.
 
 ## FluentDOM::QueryCss()
 
@@ -21,7 +21,7 @@ $result = \FluentDOM::QueryCss($html, 'text/html')
   ->addClass('red');
 ```
 
-## Selectors API (_>= 5.3_)
+## Selectors API
 
 `FluentDOM\Document`, `FluentDOM\Element`, `FluentDOM\DocumentFragment` support the [Selectors API Level 1](http://www.w3.org/TR/selectors-api/). You can use `querySelector()` and `querySelectorAll()`.
 
