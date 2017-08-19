@@ -4,15 +4,17 @@
 
 ## FluentDOM\XMLReader::read()
 ```php
-public function read(string $name = NULL, string $namespaceUri = NULL)
+public function read(string $name = NULL, string $namespaceUri = NULL, callable $filter = NULL)
 ```
-`FluentDOM\XMLReader::read()` now allows you to provide a tag name and a namespace URI.
+`FluentDOM\XMLReader::read()` now allows you to provide a tag name, a namespace URI and
+a filter function.
 
 ## FluentDOM\XMLReader::next()
 ```php
-public function next(string $name = NULL, string $namespaceUri = NULL)
+public function next(string $name = NULL, string $namespaceUri = NULL, callable $filter = NULL)
 ```
-FluentDOM\XMLReader::next() had the `$name` parameter, already. It got namespace URI added.
+FluentDOM\XMLReader::next() had the `$name` parameter, already. It got namespace URI and 
+ a filter function added.
 
 ## FluentDOM\XMLReader::registerNamespace()
 ```php
