@@ -26,7 +26,7 @@ $result = \FluentDOM::QueryCss($html, 'text/html')
 `FluentDOM\Document`, `FluentDOM\Element`, `FluentDOM\DocumentFragment` support the [Selectors API Level 1](http://www.w3.org/TR/selectors-api/). You can use `querySelector()` and `querySelectorAll()`.
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadHTML($html);
 
 foreach ($document->querySelectorAll('li') as $li) {
