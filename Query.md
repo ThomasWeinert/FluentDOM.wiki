@@ -1,6 +1,6 @@
 # FluentDOM\Query
 
-`FluentDOM\Query` is a node list for element and text nodes. It is an implementation of jQuery APIs for taversing and manipulation of XML DOMs. `FluentDOM\Query` extends from [[FluentDOM\Nodes|Nodes]].
+`FluentDOM\Query` is a node list for element and text nodes. It is an implementation of jQuery APIs for traversing and manipulation of XML DOMs. `FluentDOM\Query` extends from [[FluentDOM\Nodes|Nodes]].
 
 ## Basic Usage
 
