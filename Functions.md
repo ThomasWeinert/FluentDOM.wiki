@@ -1,6 +1,6 @@
 # Functions
 
-FluentDOM provides several functions that act ass shortcuts to access logic. This are static calls, so they introduce hard dependencies into your source, but they can be really convenient.
+FluentDOM provides several functions that act as shortcuts to access logic. These are static calls, so they introduce hard dependencies into your source, but they can be really convenient.
 
 Most of them are static functions on the abstract class `FluentDOM`.
 
