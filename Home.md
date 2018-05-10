@@ -21,7 +21,7 @@ is an shortcut for `new FluentDOM\Query(...)`.
 
 ## DOM Child Classes
 
-FluentDOM extends most of the [[DOM node classes|Extended DOM]. It adds DOM Level 3 properties and method as 
+FluentDOM extends most of the [[DOM node classes|Extended DOM]]. It adds DOM Level 3 properties and method as 
 well as a lot of syntax sugar.
 
 ## XMLReader/XMLWriter
