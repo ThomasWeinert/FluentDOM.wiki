@@ -5,7 +5,7 @@ FluentDOM provides some shortcut functions to create nodes. The following exampl
 ## Step 1: Create the base node
 
 ```php
-$dom = new FluentDOM\Document();
+$dom = new FluentDOM\DOM\Document();
 
 // add the base menu node
 $menu = $dom->appendElement('ul', ['class' => 'navigation']);
