@@ -27,13 +27,13 @@ $html = <<<HTML
 </html>
 HTML;
 
-$dom = FluentDOM($html);
-echo $dom
+$fdQuery = FluentDOM($html);
+echo $fdQuery
   ->find('//p')
   ->append(
     implode(
       ', ',
-      $dom
+      $fdQuery
         ->find('//input')
         ->map(
           function($node, $index) {

@@ -21,9 +21,9 @@ $html = <<<HTML
 </html>
 HTML;
 
-$dom = FluentDOM($html, 'text/html');
+$fdQuery = FluentDOM($html, 'text/html');
 var_dump(
-  $dom
+  $fdQuery
     ->find('//input[@type = "checkbox"]')
     ->parent()
     ->is('name() = "form"')

@@ -59,11 +59,11 @@ http://example.org/2003/12/13/atom03
   2. Fetch the href attribute of the link element as string using FluentDOM\Element::evaluate() and output it.
 
 ```php
-$dom = new FluentDOM\Document();
-$dom->loadXml($xml);
-$dom->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
+$document = new FluentDOM\Document();
+$document->loadXml($xml);
+$document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 
-foreach ($dom->evaluate('//atom:entry/atom:title') as $title) {
+foreach ($document->evaluate('//atom:entry/atom:title') as $title) {
   echo $title, "\n";
   echo $title->evaluate('string(parent::*/atom:link/@href)'), "\n\n";
 }
@@ -82,9 +82,9 @@ For reference, here is how you could do the same with the PHP DOM classes.
 
 ```php
 // standard DOM
-$dom = new DOMDocument();
-$dom->load($feed);
-$xpath = new DOMXpath($dom);
+$document = new DOMDocument();
+$document->load($feed);
+$xpath = new DOMXpath($document);
 $xpath->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 
 foreach ($xpath->evaluate('//atom:entry/atom:title') as $title) {

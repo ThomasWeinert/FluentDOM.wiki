@@ -15,8 +15,8 @@ $xml = <<<XML
 </html>
 XML;
 
-$dom = FluentDOM($xml)->find('//p');
-echo $dom[0], ' ', $dom[2];
+$document = FluentDOM($xml)->find('//p');
+echo $document[0], ' ', $document[2];
 ```
 
 ### Output

@@ -24,8 +24,8 @@ $xml = <<<XML
 XML;
 
 require('../vendor/autoload.php');
-$dom = FluentDOM($xml);
-echo $dom
+$fdQuery = FluentDOM($xml);
+echo $fdQuery
   ->find('//p')
   ->add('//p/b')
   ->toggleClass('inB');

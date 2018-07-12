@@ -16,11 +16,11 @@ XML;
 
 require_once(__DIR__.'/../../vendor/autoload.php');
 
-$dom = new FluentDOM\Document();
-$dom->preserveWhiteSpace = FALSE;
-$dom->loadXML($xml);
+$document = new FluentDOM\Document();
+$document->preserveWhiteSpace = FALSE;
+$document->loadXML($xml);
 
-var_dump(count($dom->documentElement));
+var_dump(count($document->documentElement));
 ```
 
 ### Output

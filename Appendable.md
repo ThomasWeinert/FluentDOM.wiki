@@ -13,10 +13,10 @@ class Example implements \FluentDOM\Appendable {
     );
   }
 }
-$dom = new FluentDOM\Document();
-$dom->appendChild($dom->createElement('xml'));
-$dom->documentElement->append(new Example());
-echo $dom->saveXml();
+$document = new FluentDOM\Document();
+$document->appendChild($document->createElement('xml'));
+$document->documentElement->append(new Example());
+echo $document->saveXml();
 ```
 
 ### Output

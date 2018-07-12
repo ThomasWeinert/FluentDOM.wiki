@@ -17,13 +17,13 @@ A shortcut to create, configure an append an element node.
 ## Usage
 
 ```php
-$dom = new FluentDOM\Document();
-$dom->appendChild($dom->createElement('div'));
-$dom->documentElement->appendElement(
+$document = new FluentDOM\Document();
+$document->appendChild($document->createElement('div'));
+$document->documentElement->appendElement(
   'span', 'Hello World!', ['class' => 'message']
 );
 
-echo $dom->saveXML();
+echo $document->saveXML();
 ```
 
 ### Output

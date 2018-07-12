@@ -3,10 +3,10 @@
 The FluentDOM\Document includes a namespace resolver. You can register namespaces that will be used to resolve qualified names in methods like `createElement()` or `setAttribute()`. You can even register a default namespace. 
 
 ```php
-$dom = new FluentDOM\Document();
-$dom->registerNamespace('#default', 'http://www.w3.org/2005/Atom');
+$document = new FluentDOM\Document();
+$document->registerNamespace('#default', 'http://www.w3.org/2005/Atom');
 
-$feed = $dom->appendElement('feed');
+$feed = $document->appendElement('feed');
 $feed->appendElement('title', 'Example Feed');
 $feed->appendElement('link', ['href' => 'http://example.org/']);
 $feed->appendElement('updated', '2003-12-13T18:30:02Z');
@@ -20,8 +20,8 @@ $entry->appendElement('id', 'urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a');
 $entry->appendElement('updated', '2003-12-13T18:30:02Z');
 $entry->appendElement('summary', 'Some text.');
 
-$dom->formatOutput = TRUE;
-echo $dom->saveXml();
+$document->formatOutput = TRUE;
+echo $document->saveXml();
 ```
 
 ### Output

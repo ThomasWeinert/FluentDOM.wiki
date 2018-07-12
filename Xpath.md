@@ -22,9 +22,9 @@ Calls the `FluentDOM\Xpath::evaluate()` and return the first matched node or NUL
 #### Usage
 
 ```php
-$dom = new FluentDOM\Document();
-$dom->loadXml('<xml>Hello World</xml>');
-$xpath = new FluentDOM\Xpath($dom);
+$document = new FluentDOM\Document();
+$document->loadXml('<xml>Hello World</xml>');
+$xpath = new FluentDOM\Xpath($document);
 echo $xpath->firstOf('//xml');
 ```
 
@@ -39,9 +39,9 @@ If both quotes are included in the string, the method will generate a concat() f
 
 ```php
 $value = "World";
-$dom = new FluentDOM\Document();
-$dom->loadXml('<xml>Hello World</xml>');
-$xpath = new FluentDOM\Xpath($dom);
+$document = new FluentDOM\Document();
+$document->loadXml('<xml>Hello World</xml>');
+$xpath = new FluentDOM\Xpath($document);
 echo $xpath->evaluate(
   'string(//xml[contains(., '.$xpath->quote($value).')])'
 );

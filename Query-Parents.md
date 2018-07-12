@@ -26,17 +26,17 @@ $html = <<<HTML
 </html>
 HTML;
 
-$dom = FluentDOM($html);
+$fdQuery = FluentDOM($html);
 $parents = implode(
   ', ',
-  $dom
+  $fdQuery
     ->find('//b')
     ->parents()
     ->map(
         create_function('$node', 'return $node->tagName;')
       )
 );
-echo $dom
+echo $fdQuery
   ->find('//b')
   ->append('<strong>'.htmlspecialchars($parents).'</strong>');
 ```

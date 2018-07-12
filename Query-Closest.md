@@ -28,8 +28,8 @@ $xml = <<<HTML
 </html>
 HTML;
 
-$dom = FluentDOM($xml, 'text/html');
-echo $dom
+$fdQuery = FluentDOM($xml, 'text/html');
+echo $fdQuery
   ->find('//u')
   ->closest('self::li')
   ->addClass('foundIt');

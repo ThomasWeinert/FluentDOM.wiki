@@ -12,7 +12,7 @@ You can provide a namespace to prefix mapping. The prefixes of all matching elem
 
 ```php
 $transformer = new FluentDOM\Transformer\Namespaces\Optimize(
-  $dom,
+  $document,
   [
     'http://www.w3.org/2005/Atom' => 'feed',
     'http://www.w3.org/1999/xhtml' => ''

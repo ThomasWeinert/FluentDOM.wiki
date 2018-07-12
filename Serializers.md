@@ -5,7 +5,7 @@ Classes that can be used to convert the DOM document into a specific output form
 The general usage syntax is:
 
 ```php
-echo new \FluentDOM\Serializer\Json\JsonML($dom);
+echo new \FluentDOM\Serializer\Json\JsonML($node);
 ```
 
 ## Json Serializers
@@ -13,7 +13,7 @@ echo new \FluentDOM\Serializer\Json\JsonML($dom);
 These serializer classes implement JsonSerializeable. They can be used with `json_encode()`.
 
 ```php
-echo json_encode(new \FluentDOM\Serializer\Json\JsonML($dom), JSON_PRETTY_PRINT);
+echo json_encode(new \FluentDOM\Serializer\Json\JsonML($node), JSON_PRETTY_PRINT);
 ```
 
 ### Supported Formats

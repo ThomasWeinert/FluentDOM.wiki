@@ -22,8 +22,8 @@ $xml = <<<XML
 </html>
 XML;
 
-$dom = FluentDOM($xml);
-echo $dom
+$fdQuery = FluentDOM($xml);
+echo $fdQuery
   ->find('//p')
   ->find('.//b')
   ->addBack()

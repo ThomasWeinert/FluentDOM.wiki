@@ -25,11 +25,11 @@ $xml = <<<'XML'
 </feed>
 XML;
 
-$dom = new FluentDOM\Document();
-$dom->preserveWhiteSpace = FALSE;
-$dom->loadXML($xml);
+$document = new FluentDOM\Document();
+$document->preserveWhiteSpace = FALSE;
+$document->loadXML($xml);
 
-foreach ($dom->documentElement as $node) {
+foreach ($document->documentElement as $node) {
   echo get_class($node), " ";
   if ($node instanceof DOMElement) {
     echo ' - ', $node->nodeName;
@@ -73,12 +73,12 @@ $xml = <<<'XML'
 </feed>
 XML;
 
-$dom = new FluentDOM\Document();
-$dom->preserveWhiteSpace = FALSE;
-$dom->loadXML($xml);
+$document = new FluentDOM\Document();
+$document->preserveWhiteSpace = FALSE;
+$document->loadXML($xml);
 
 $iterator = new RecursiveIteratorIterator(
-  $dom->documentElement, RecursiveIteratorIterator::SELF_FIRST
+  $document->documentElement, RecursiveIteratorIterator::SELF_FIRST
 );
 
 foreach ($iterator as $node) {

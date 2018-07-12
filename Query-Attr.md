@@ -24,9 +24,9 @@ $xml = <<<XML
 </html:html>
 XML;
 
-$dom = FluentDOM($xml);
-$dom->registerNamespace('h', 'http://www.w3.org/1999/xhtml');
-echo $dom
+$fdQuery = FluentDOM($xml);
+$fdQuery->registerNamespace('h', 'http://www.w3.org/1999/xhtml');
+echo $fdQuery
   ->find('//h:a')
   ->attr('href');
 ```

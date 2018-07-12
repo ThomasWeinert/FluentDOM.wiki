@@ -17,11 +17,11 @@ You need to call this method before appending other nodes. They will get their o
 The examples adds the default namespace used in the summary elements to the feed element.
 
 ```php
-$dom = new FluentDOM\Document();
-$dom->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
-$dom->registerNamespace('#default', 'http://www.w3.org/1999/xhtml');
+$document = new FluentDOM\Document();
+$document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
+$document->registerNamespace('#default', 'http://www.w3.org/1999/xhtml');
 
-$feed = $dom->appendElement('atom:feed');
+$feed = $document->appendElement('atom:feed');
 $feed->applyNamespaces();
 $feed->appendElement('atom:title', 'Example Feed');
 $feed->appendElement('atom:link', ['href' => 'http://example.org/']);;
@@ -32,8 +32,8 @@ $entry->appendElement('atom:id', 'urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a'
 $entry->appendElement('atom:updated', '2003-12-13T18:30:02Z');
 $entry->appendElement('atom:summary')->appendElement('p', 'Some text.');
 
-$dom->formatOutput = TRUE;
-echo $dom->saveXml();
+$document->formatOutput = TRUE;
+echo $document->saveXml();
 ```
 
 ### Output
