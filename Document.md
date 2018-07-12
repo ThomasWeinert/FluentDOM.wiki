@@ -6,6 +6,7 @@
 
 * [[->appendElement|Document-Append]]
 * [[->createElement|Document-CreateElement]]
+* [[->createDocumentType|Document-CreateDocumentType]]
 * [[->evaluate|Document-Evaluate]]
 * [[->find|Document-Find]]
 * [[->getNamespace|Document-getNamespace]]
