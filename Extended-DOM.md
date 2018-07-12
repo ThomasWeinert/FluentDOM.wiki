@@ -1,14 +1,15 @@
 FluentDOM provides extended versions the most DOM node classes.
 
- * FluentDOM\DOM\Attribute extends `DOMAttribute`
- * FluentDOM\DOM\CdataSection extends `DOMCdataSection`
- * FluentDOM\DOM\Comment extends `DOMComment`
+ * [[FluentDOM\DOM\Attribute|Attribute] extends `DOMAttribute`
+ * [[FluentDOM\DOM\CdataSection|CdataSection]] extends `DOMCdataSection`
+ * [[FluentDOM\DOM\Comment|Comment]] extends `DOMComment`
  * [[FluentDOM\DOM\Document|Document]] extends `DOMDocument`
  * [[FluentDOM\DOM\DocumentFragment|DocumentFragment]] extends `DOMDocumentFragment`
- * EntityReference extends `DOMEntityReference`
+ * [[FluentDOM\DOM\EntityReference|EntityReference]] extends `DOMEntityReference`
  * [[FluentDOM\DOM\Element|Element]] extends `DOMElement`
- * FluentDOM\DOM\ProcessingInstruction extends `DOMProcessingInstruction`
- * FluentDOM\DOM\Text extends `DOMText`
+ * [[FluentDOM\DOM\Implementation|Implementation]] extends `DOMImplementation`
+ * [[FluentDOM\DOM\ProcessingInstruction|ProcessingInstruction]] extends `DOMProcessingInstruction`
+ * [[FluentDOM\DOM\Text|Text]] extends `DOMText`
 
 ### Functor
 
