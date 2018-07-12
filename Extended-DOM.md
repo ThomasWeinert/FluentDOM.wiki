@@ -1,6 +1,6 @@
 FluentDOM provides extended versions the most DOM node classes.
 
- * [[FluentDOM\DOM\Attribute|Attribute] extends `DOMAttribute`
+ * [[FluentDOM\DOM\Attribute|Attribute]] extends `DOMAttribute`
  * [[FluentDOM\DOM\CdataSection|CdataSection]] extends `DOMCdataSection`
  * [[FluentDOM\DOM\Comment|Comment]] extends `DOMComment`
  * [[FluentDOM\DOM\Document|Document]] extends `DOMDocument`
