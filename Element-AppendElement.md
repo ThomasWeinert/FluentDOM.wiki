@@ -1,13 +1,13 @@
-## FluentDOM\Element::appendElement()
+## FluentDOM\DOM\Element::appendElement()
 
 ```
-FluentDOM\Element appendElement(
+FluentDOM\DOM\Element appendElement(
   string $name [ , string $content = '' [ , array $attributes = NULL ]]
 )
 ```
 
 ```
-FluentDOM\Element appendElement(
+FluentDOM\DOM\Element appendElement(
   string $name [ , array $attributes = NULL ]
 )
 ```
@@ -17,7 +17,7 @@ A shortcut to create, configure an append an element node.
 ## Usage
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->appendChild($document->createElement('div'));
 $document->documentElement->appendElement(
   'span', 'Hello World!', ['class' => 'message']

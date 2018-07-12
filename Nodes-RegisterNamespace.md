@@ -4,7 +4,7 @@
 void registerNamespace(string $prefix, string $namespace);
 ```
 
-Registers a namespace for the Nodes instance. The namespace will be registered on the attached Xpath instance. If the document property contains a FluentDOM\Document, the namespace will be registered here, too.
+Registers a namespace for the Nodes instance. The namespace will be registered on the attached Xpath instance. If the document property contains a FluentDOM\DOM\Document, the namespace will be registered here, too.
 
 ### Usage
 

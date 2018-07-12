@@ -23,7 +23,7 @@ $result = \FluentDOM::QueryCss($html, 'text/html')
 
 ## Selectors API
 
-`FluentDOM\Document`, `FluentDOM\Element`, `FluentDOM\DocumentFragment` support the [Selectors API Level 1](http://www.w3.org/TR/selectors-api/). You can use `querySelector()` and `querySelectorAll()`.
+`FluentDOM\DOM\Document`, `FluentDOM\DOM\Element`, `FluentDOM\DOM\DocumentFragment` support the [Selectors API Level 1](http://www.w3.org/TR/selectors-api/). You can use `querySelector()` and `querySelectorAll()`.
 
 ```php
 $document = new FluentDOM\DOM\Document();

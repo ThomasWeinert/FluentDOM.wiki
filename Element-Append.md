@@ -1,7 +1,10 @@
-# FluentDOM\Element::append()
+# FluentDOM\DOM\Element::append()
 
 ```
-void append(FluentDOM\Appendable $element);
+void append(mixed $nodes);
 ```
 
-Appends an object that implements [[FluentDOM\Appendable|Appendable]] to an element node.
+An implementation of the DOM Level 3 append() method. 
+
+Additionally it appends an object that implements 
+[[FluentDOM\Appendable|Appendable]] to an element node.

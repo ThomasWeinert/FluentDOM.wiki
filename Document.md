@@ -1,6 +1,6 @@
-# FluentDOM\Document
+# FluentDOM\DOM\Document
 
-`FluentDOM\Document` extends [DOMDocument](http://www.php.net/manual/en/class.domdocument.php).
+`FluentDOM\DOM\Document` extends [DOMDocument](http://www.php.net/manual/en/class.domdocument.php).
 
 ## Methods
 

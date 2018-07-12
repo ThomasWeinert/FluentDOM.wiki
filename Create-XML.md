@@ -47,7 +47,7 @@ The return value of the function is an object that implements `FluentDOM\Appenda
 The other way is using the DOM methods. 
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 $document->formatOutput = TRUE;
 
@@ -68,4 +68,4 @@ $entry->appendElement('atom:summary', 'Some text.');
 echo $document->saveXml();
 ```
 
-`appendElement()` combines `FluentDOM\Document::createElement()` and `DOMNode::appendChild()`, You can call them seperatly and `FluentDOM\Document::createElement()` will use the registered namespaces to resolve prefixes.
+`appendElement()` combines `FluentDOM\DOM\Document::createElement()` and `DOMNode::appendChild()`, You can call them separately and `FluentDOM\DOM\Document::createElement()` will use the registered namespaces to resolve prefixes.

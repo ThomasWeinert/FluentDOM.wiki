@@ -1,6 +1,6 @@
-# FluentDOM\Element ArrayAccess
+# FluentDOM\DOM\Element ArrayAccess
 
-`FluentDOM\Element` implements the [ArrayAccess](http://www.php.net/ArrayAccess) interface.
+`FluentDOM\DOM\Element` implements the [ArrayAccess](http://www.php.net/ArrayAccess) interface.
 A numeric key access the child node, a qualified name the attribute.
 
 ## Example
@@ -25,7 +25,7 @@ $xml = <<<'XML'
 </feed>
 XML;
 
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->preserveWhiteSpace = FALSE;
 $document->loadXML($xml);
 $document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');

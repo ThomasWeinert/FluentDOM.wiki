@@ -21,7 +21,7 @@ FluentDOM\XMLReader::next() had the `$name` parameter, already. It got namespace
 public function registerNamespace(string $prefix, string $namespace)
 ```
 
-This method registers a namespace on the `XMLReader` itself. This allows other methods to resolve prefixes in tag name arguments. The namespaces are propagated to `FluentDOM\Document` instances created by `expand()`.
+This method registers a namespace on the `XMLReader` itself. This allows other methods to resolve prefixes in tag name arguments. The namespaces are propagated to `FluentDOM\DOM\Document` instances created by `expand()`.
 
 ## FluentDOM\XMLReader Iterators
 

@@ -1,9 +1,9 @@
-# FluentDOM\Attribute
+# FluentDOM\DOM\Attribute
 
-`FluentDOM\Attribute` extends [DOMAttr](http://www.php.net/manual/en/class.domattr.php) and allows it to be cast to a string.
+`FluentDOM\DOM\Attribute` extends [DOMAttr](http://www.php.net/manual/en/class.domattr.php) and allows it to be cast to a string.
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadXml('<xml attr="Hello World!"/>');
 echo $document->documentElement->getAttributeNode('attr');
 ```

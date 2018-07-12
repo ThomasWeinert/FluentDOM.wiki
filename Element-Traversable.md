@@ -25,7 +25,7 @@ $xml = <<<'XML'
 </feed>
 XML;
 
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->preserveWhiteSpace = FALSE;
 $document->loadXML($xml);
 
@@ -73,7 +73,7 @@ $xml = <<<'XML'
 </feed>
 XML;
 
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->preserveWhiteSpace = FALSE;
 $document->loadXML($xml);
 

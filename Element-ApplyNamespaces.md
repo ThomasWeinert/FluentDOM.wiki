@@ -1,9 +1,9 @@
-## FluentDOM\Element::applyNamespaces()
+## FluentDOM\DOM\Element::applyNamespaces()
 
 _(FluentDOM 5.1)_
 
 ```
-FluentDOM\Element appendElement(
+FluentDOM\DOM\Element appendElement(
   [ string|array $prefixes = NULL ]
 )
 ```
@@ -17,7 +17,7 @@ You need to call this method before appending other nodes. They will get their o
 The examples adds the default namespace used in the summary elements to the feed element.
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 $document->registerNamespace('#default', 'http://www.w3.org/1999/xhtml');
 

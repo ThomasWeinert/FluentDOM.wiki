@@ -51,15 +51,15 @@ http://example.org/2003/12/13/atom03
 
 ## Using FluentDOMs extended DOM API
 
-1. Create a FluentDOM\Document
+1. Create a FluentDOM\DOM\Document
 2. Load the feed
 3. Register a prefix for the Atom namespace
-4. Fetch all title elements using FluentDOM\Document::evaluate() and iterate them.
+4. Fetch all title elements using FluentDOM\DOM\Document::evaluate() and iterate them.
   1. Output the title element node (will be cast to string)
-  2. Fetch the href attribute of the link element as string using FluentDOM\Element::evaluate() and output it.
+  2. Fetch the href attribute of the link element as string using FluentDOM\DOM\Element::evaluate() and output it.
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadXml($xml);
 $document->registerNamespace('atom', 'http://www.w3.org/2005/Atom');
 

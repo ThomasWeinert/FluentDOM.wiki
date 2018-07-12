@@ -1,13 +1,13 @@
-## FluentDOM\Document::appendElement()
+## FluentDOM\DOM\Document::appendElement()
 
 ```
-FluentDOM\Document appendElement(
+FluentDOM\DOM\Document appendElement(
   string $name [ , string $content = '' [ , array $attributes = NULL ]]
 )
 ```
 
 ```
-FluentDOM\Document appendElement(
+FluentDOM\DOM\Document appendElement(
   string $name [ , array $attributes = NULL ]
 )
 ```

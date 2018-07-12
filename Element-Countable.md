@@ -16,7 +16,7 @@ XML;
 
 require_once(__DIR__.'/../../vendor/autoload.php');
 
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->preserveWhiteSpace = FALSE;
 $document->loadXML($xml);
 

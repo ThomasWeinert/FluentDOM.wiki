@@ -1,4 +1,4 @@
-## FluentDOM\Document::createElement
+## FluentDOM\DOM\Document::createElement
 
 ```
 FluentDOM\Element createElement(

@@ -144,7 +144,7 @@ echo $_(
 The return value implements [[FluentDOM\Appendable|Appendable]]. This allows to append created fragments to existing documents.
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadHtml(
   '<!DOCTYPE html>
    <html><body><div id="navigation"/></body></html>'

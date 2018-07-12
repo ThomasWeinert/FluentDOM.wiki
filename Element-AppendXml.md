@@ -1,4 +1,4 @@
-# FluentDOM\Element::appendXml()
+# FluentDOM\DOM\Element::appendXml()
 
 ```
 void appendXml(string $xmlFragment)
@@ -9,7 +9,7 @@ Appends an XML fragment to the XML element node.
 ## Usage
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->appendChild($document->createElement('div'));
 $document->documentElement->appendXml(
   'Hello <b>World</b>!'

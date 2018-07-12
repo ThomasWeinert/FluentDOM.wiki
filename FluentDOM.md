@@ -16,7 +16,7 @@ Returns a functor ([[FluentDOM\Nodes\Creator|Creator]] that allows to create XML
 
 ## FluentDOM::load() _(5.2)_
 
-Returns a [[FluentDOM\Document|Document]] instance using the registered loaders. This is an extended DOMDocument.
+Returns a [[FluentDOM\DOM\Document|Document]] instance using the registered loaders. This is an extended DOMDocument.
 
 ## FluentDOM::registerLoader() _(5.2)_
 

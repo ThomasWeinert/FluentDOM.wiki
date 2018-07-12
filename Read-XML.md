@@ -22,7 +22,7 @@ The main difference between reading XML and HTML are namespaces. So lets read so
 </feed>
 ```
 
-This example feed does not use a namespace prefix, but that does not make a difference for reading it. FluentDOM allows you to register you own prefixes on the `FluentDOM\Document` object. These will be used in xpath expressions and DOM methods.
+This example feed does not use a namespace prefix, but that does not make a difference for reading it. FluentDOM allows you to register you own prefixes on the `FluentDOM\DOM\Document` object. These will be used in xpath expressions and DOM methods.
 
 ```php
 $document = FluentDOM::load($xmlString);

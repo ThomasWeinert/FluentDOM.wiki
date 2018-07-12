@@ -38,7 +38,7 @@ $_ = new FluentDOM\Nodes\Creator('1.0', 'utf-8');
 
 _(FluentDOM >= 5.2)_
  
-Returns a FluentDOM\Document() instance. This uses the loaders, so you can load formats like JSON, too. `FluentDOM::setLoader()` even allows you to define a specific loader if really necessary.
+Returns a FluentDOM\DOM\Document() instance. This uses the loaders, so you can load formats like JSON, too. `FluentDOM::setLoader()` even allows you to define a specific loader if really necessary.
 
 ```php
 // static call

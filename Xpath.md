@@ -22,7 +22,7 @@ Calls the `FluentDOM\Xpath::evaluate()` and return the first matched node or NUL
 #### Usage
 
 ```php
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadXml('<xml>Hello World</xml>');
 $xpath = new FluentDOM\Xpath($document);
 echo $xpath->firstOf('//xml');
@@ -39,7 +39,7 @@ If both quotes are included in the string, the method will generate a concat() f
 
 ```php
 $value = "World";
-$document = new FluentDOM\Document();
+$document = new FluentDOM\DOM\Document();
 $document->loadXml('<xml>Hello World</xml>');
 $xpath = new FluentDOM\Xpath($document);
 echo $xpath->evaluate(
